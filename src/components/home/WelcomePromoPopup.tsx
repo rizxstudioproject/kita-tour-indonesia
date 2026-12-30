@@ -118,7 +118,7 @@ export function WelcomePromoPopup({
           role="dialog"
           aria-modal="true"
           aria-labelledby="welcome-promo-heading"
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#0D0D0D]/72 px-5 py-6 backdrop-blur-sm sm:px-6"
+          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-[#0D0D0D]/72 px-5 py-6 backdrop-blur-sm sm:px-6"
         >
           <motion.div
             initial={
@@ -138,7 +138,7 @@ export function WelcomePromoPopup({
               damping: 26,
             }}
             onClick={(e) => e.stopPropagation()}
-            className="no-scrollbar relative max-h-[92vh] w-full max-w-[380px] overflow-y-auto pt-20 sm:max-w-[390px] sm:pt-24"
+            className="relative my-auto w-full max-w-[380px] pt-16 sm:max-w-[390px] sm:pt-20"
           >
             {/* Top-right floating close button */}
             <button
@@ -176,7 +176,7 @@ export function WelcomePromoPopup({
                     repeat: Infinity,
                     ease: "easeInOut",
                   }}
-                  className="relative h-36 w-56 drop-shadow-[0_18px_22px_rgba(0,0,0,0.42)]"
+                  className="relative h-32 w-52 drop-shadow-[0_18px_22px_rgba(0,0,0,0.42)] sm:h-36 sm:w-56"
                 >
                   <Image
                     src="/images/brand/dji-mini-5-pro.svg"
@@ -194,7 +194,7 @@ export function WelcomePromoPopup({
             {/* Framed Ticket Body */}
             <div className="overflow-hidden rounded-[28px] bg-white shadow-[0_28px_70px_rgba(0,0,0,0.45)] ring-1 ring-[#B0E454]/50">
               {/* Top branded board with corner rivets */}
-              <div className="relative border-b border-[#224F10]/12 bg-gradient-to-b from-[#EAFFD0] via-[#F4FCE6] to-white px-6 pb-6 pt-14 text-center sm:px-7 sm:pt-16">
+              <div className="relative border-b border-[#224F10]/12 bg-gradient-to-b from-[#EAFFD0] via-[#F4FCE6] to-white px-6 pb-5 pt-12 text-center sm:px-7 sm:pt-14">
                 {/* 4 decorative corner pins */}
                 <span className="absolute left-3.5 top-3.5 h-2.5 w-2.5 rounded-full bg-[#224F10]/30 ring-2 ring-white" />
                 <span className="absolute right-3.5 top-3.5 h-2.5 w-2.5 rounded-full bg-[#224F10]/30 ring-2 ring-white" />
@@ -268,7 +268,7 @@ export function WelcomePromoPopup({
               </div>
 
               {/* Action Footer */}
-              <div className="bg-white px-6 py-5 text-center sm:px-7">
+              <div className="bg-white px-6 py-4 text-center sm:px-7">
                 <button
                   type="button"
                   onClick={() =>
